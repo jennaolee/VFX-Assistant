@@ -1,6 +1,7 @@
 # VFX Assistant
 ### IAT460: Generative AI
 **Simon Fraser University, Spring 2026**
+
 **Jenna Lee**
 
 ---
@@ -40,7 +41,7 @@ Several deliberate design choices shaped the system:
 
 - **Language as the interface.** A natural language prompt is expressive and accessible to a broad range of users. The LLM acts as an interpreter between creative intent and technical parameters.
 - **Parametric planning over direct generation.** Rather than generating a final composite directly, the system plans a set of parametric layers first. This makes the output inspectable, editable, and reproducible.
-- **Temporal coherend.** Two temporal modes: a lightweight drift system and a full keyframe sequence are used to enhance realism.
+- **Temporal coherence.** Two temporal modes: a lightweight drift system and a full keyframe sequence are used to enhance realism.
 - **Depth awareness.** Monocular depth estimation was integrated to keep effects physically grounded behind foreground objects.
 - **Exploration over commitment.** Variation mode lets users generate and compare multiple aesthetic directions before rendering the full video.
 
@@ -70,7 +71,7 @@ VFX Assistant integrates five distinct AI/ML components, each chosen for a speci
 
 ## 3. Features
 
-CLI arguments are provided in ()
+CLI arguments are provided in brackets ()
 1. **Automated scene analysis** — BLIP captions sampled keyframes; rule-based shot type classification (wide / medium / close-up) informs planning
 2. **LLM-driven VFX planning** — Llama 3.3-70B generates a parametric layer plan as structured JSON from scene and prompt input
 3. **Stable Diffusion layer generation** — best-of-3 sampling with alpha variance scoring; luminance-based alpha extraction
@@ -91,7 +92,7 @@ CLI arguments are provided in ()
 ---
 
 ## 4. System Architecture
-<img src="assets/system-design.png" alt="Description" width="250">
+<img src="assets/system-design.png" alt="Description" width="400">
 
 ```
 Input: video and creative prompt
@@ -140,6 +141,7 @@ conda activate vfx-assistant
 pip install -r requirements.txt
 
 or 
+
 pip install torch torchvision
 pip install diffusers transformers accelerate 
 pip install huggingface_hub pillow opencv-python tdqm
@@ -235,10 +237,11 @@ vfx_output/
 
 | Original | Composited V0 | Composited V1 | Composited V2 | Composited V3 |
 |---|---|
-| *<video src="data/beach.mp4" width="400" controls></video>* | *<video src="samples/variations/v0/output.mp4" width="250" controls></video>* | *<video src="samples/variations/v1/output.mp4" width="250" controls></video>* | *<video src="samples/variations/v2/output.mp4" width="250" controls></video>* | *<video src="samples/variations/v3/output.mp4" width="250" controls></video>* |
+| * ![Description](samples/gifs/beach.gif) * | *![Description](samples/gifs/v0.gif)* | *![Description](samples/gifs/v1.gif)* | *![Description](samples/gifs/v2.gif)* | *![Description](samples/gifs/v3.gif)* |
 
 **Contact Sheet:**
-<img src="samples/variations_contact_sheet.png" alt="Description" width="250">
+
+<img src="samples/variations_contact_sheet.png" alt="Description" width="400">
 
 **Generated plan: Composited V0**
 ```json
@@ -294,7 +297,7 @@ vfx_output/
 ### Temporal Sequence — Frame Comparison
 **Prompt:** `"Light smoke and fog over the forest"` with `--temporal-frames 8`
 
-*<video src="samples/output_multi.mp4" width="400" controls></video>*
+*![Description](samples/gifs/forest.gif)*
 
 ---
 
