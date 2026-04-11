@@ -235,9 +235,21 @@ vfx_output/
 ### Fog - Variation Mode, N = 3
 **Prompt:** `"Add light smoke in the sky and rolling on the ground"`
 
-| Original | Composited V0 | Composited V1 | Composited V2 | Composited V3 |
-|---|---|
-| * ![Description](samples/gifs/beach.gif) * | *![Description](samples/gifs/v0.gif)* | *![Description](samples/gifs/v1.gif)* | *![Description](samples/gifs/v2.gif)* | *![Description](samples/gifs/v3.gif)* |
+
+Original:
+![Description](samples/gifs/beach.gif)
+
+V0:
+![Description](samples/gifs/v0.gif)
+
+V1:
+![Description](samples/gifs/v1.gif)
+
+V2:
+![Description](samples/gifs/v2.gif)
+
+V3:
+![Description](samples/gifs/v3.gif)
 
 **Contact Sheet:**
 
