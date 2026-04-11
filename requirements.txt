@@ -1,0 +1,10 @@
+diffusers==0.37.1
+huggingface_hub==1.8.0
+numpy==2.4.4
+opencv_python==4.13.0.92
+Pillow==12.2.0
+python-dotenv==1.2.2
+PyYAML==6.0.3
+torch==2.11.0
+tqdm==4.67.3
+transformers==5.4.0

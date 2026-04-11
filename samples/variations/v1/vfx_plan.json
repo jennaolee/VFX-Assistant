@@ -1,0 +1,47 @@
+{
+  "effect_type": "smoke",
+  "scene_context": "A wide shot of a beach with clear blue water and a mountain in the background, with a fire on the beach.",
+  "layers": [
+    {
+      "name": "Smoke Layer 1",
+      "density": 0.94,
+      "color_rgb": [
+        120,
+        104,
+        137
+      ],
+      "opacity": 0.74,
+      "height_falloff": 0.25,
+      "wind_direction_degrees": 303,
+      "blur_radius": 13
+    },
+    {
+      "name": "Smoke Layer 2",
+      "density": 0.56,
+      "color_rgb": [
+        212,
+        191,
+        207
+      ],
+      "opacity": 0.81,
+      "height_falloff": 0.25,
+      "wind_direction_degrees": 259,
+      "blur_radius": 16
+    },
+    {
+      "name": "Smoke Layer 3",
+      "density": 0.7,
+      "color_rgb": [
+        242,
+        255,
+        255
+      ],
+      "opacity": 0.59,
+      "height_falloff": 0.18,
+      "wind_direction_degrees": 298,
+      "blur_radius": 16
+    }
+  ],
+  "variation_index": 1,
+  "style_seed": 1042
+}

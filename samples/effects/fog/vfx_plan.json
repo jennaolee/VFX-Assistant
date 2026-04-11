@@ -1,0 +1,32 @@
+{
+  "effect_type": "fog",
+  "scene_context": "A monkey in a tree with green leaves, in a forest environment, shot in medium shot.",
+  "layers": [
+    {
+      "name": "Dark Smoke",
+      "density": 0.5,
+      "color_rgb": [
+        30,
+        30,
+        30
+      ],
+      "opacity": 0.7,
+      "height_falloff": 0.8,
+      "wind_direction_degrees": 270,
+      "blur_radius": 10
+    },
+    {
+      "name": "Forest Dust",
+      "density": 0.2,
+      "color_rgb": [
+        100,
+        100,
+        100
+      ],
+      "opacity": 0.3,
+      "height_falloff": 0.5,
+      "wind_direction_degrees": 0,
+      "blur_radius": 5
+    }
+  ]
+}

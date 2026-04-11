@@ -1,0 +1,14 @@
+num_samples: 3            
+num_inference_steps: 50   
+guidance_scale: 12.0      
+n_variations: 6          
+output_dir: vfx_output
+presets_dir: ~/.vfx_presets
+thumb_w: 400
+thumb_h: 300
+preview_clip_seconds: 3  
+wind_scroll_speed: 0.4   
+flicker_amplitude: 0.04   
+flicker_frequency: 0.08   
+depth_strength: 0.6       
+exr_output: false
