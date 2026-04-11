@@ -92,7 +92,7 @@ CLI arguments are provided in brackets ()
 ---
 
 ## 4. System Architecture
-<img src="assets/system-design.png" alt="Description" width="400">
+<img src="assets/system-design.png" alt="Description" width="800">
 
 ```
 Input: video and creative prompt
@@ -253,7 +253,7 @@ V3:
 
 **Contact Sheet:**
 
-<img src="samples/variations_contact_sheet.png" alt="Description" width="400">
+<img src="samples/variations_contact_sheet.png" alt="Description" width="800">
 
 **Generated plan: Composited V0**
 ```json
